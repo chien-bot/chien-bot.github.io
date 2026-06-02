@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yap How Chien — Data Science &amp; AI</title>
+  <meta name="description" content="Yap How Chien — Big Data &amp; Data Science. Beijing Institute of Technology. AI agents, databases, and applied machine learning." />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Yap How Chien — Data Science &amp; AI" />
+  <meta property="og:description" content="Big Data &amp; Data Science · Beijing Institute of Technology" />
+  <meta property="og:type" content="website" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..600&family=Hanken+Grotesk:wght@300..700&family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- grain + grid atmosphere -->
+  <div class="grain" aria-hidden="true"></div>
+  <div class="grid-bg" aria-hidden="true"></div>
+  <div class="glow" aria-hidden="true"></div>
+
+  <!-- scroll progress -->
+  <div class="progress-rail" aria-hidden="true"><span class="progress-bar"></span></div>
+
+  <!-- side coordinate readout (desktop) -->
+  <aside class="coord" aria-hidden="true">
+    <span class="coord-label">scroll</span>
+    <span class="coord-val" data-coord>00.0</span>
+    <span class="coord-axis">y-axis</span>
+  </aside>
+
+  <!-- nav -->
+  <nav class="nav">
+    <a href="#top" class="brand">
+      <span class="brand-mark">YHC</span>
+      <span class="brand-dot"></span>
+    </a>
+    <div class="nav-links">
+      <a href="#about" data-i18n="nav.about"><i>01</i> About</a>
+      <a href="#awards" data-i18n="nav.awards"><i>02</i> Awards</a>
+      <a href="#projects" data-i18n="nav.projects"><i>03</i> Projects</a>
+      <a href="#contact" data-i18n="nav.contact"><i>04</i> Contact</a>
+    </div>
+    <div class="nav-right">
+      <button class="lang-toggle" type="button" data-lang-toggle aria-label="Switch language / 切换语言">
+        <span data-lang="en">EN</span>
+        <span class="lang-sep" aria-hidden="true">/</span>
+        <span data-lang="zh">中</span>
+      </button>
+      <a href="#contact" class="nav-cta" data-i18n="nav.available">
+        <span class="status-dot"></span> Available
+      </a>
+    </div>
+  </nav>
+
+  <!-- hero -->
+  <header class="hero" id="top">
+    <figure class="hero-photo reveal" style="--d:.05s">
+      <img src="assets/profile.jpg" alt="Portrait of Yap How Chien" width="866" height="1300" />
+      <span class="hp-tick hp-tl"></span>
+      <span class="hp-tick hp-tr"></span>
+      <span class="hp-tick hp-bl"></span>
+      <span class="hp-tick hp-br"></span>
+      <figcaption class="hp-cap">Yap How Chien · 馬來西亞</figcaption>
+    </figure>
+
+    <div class="hero-content">
+    <div class="hero-meta reveal" style="--d:.12s">
+      <span data-i18n="hero.portfolio">[ Portfolio ]</span>
+      <span class="hero-meta-line"></span>
+      <span>EST. 2026</span>
+    </div>
+
+    <h1 class="hero-title">
+      <span class="line reveal" style="--d:.05s">Yap</span>
+      <span class="line reveal" style="--d:.12s">How <em>Chien</em></span>
+    </h1>
+
+    <p class="hero-role reveal" style="--d:.2s" data-i18n="hero.role">
+      AI&nbsp;Agents <span class="amp">×</span> Data&nbsp;Science
+    </p>
+
+    <div class="hero-facts reveal" style="--d:.28s">
+      <div class="fact">
+        <span class="fact-k" data-i18n="hero.based_k">Based in</span>
+        <span class="fact-v" data-i18n="hero.based_v">Malaysia 🇲🇾</span>
+      </div>
+      <div class="fact">
+        <span class="fact-k" data-i18n="hero.major_k">Major</span>
+        <span class="fact-v" data-i18n="hero.major_v">Data Science &amp; Big Data Technology</span>
+        <span class="fact-sub" data-i18n="hero.major_sub">Beijing Institute of Technology</span>
+      </div>
+      <div class="fact">
+        <span class="fact-k" data-i18n="hero.focus_k">Focus</span>
+        <span class="fact-v" data-i18n="hero.focus_v">AI Agents · Databases · ML</span>
+      </div>
+    </div>
+    </div>
+
+    <a href="#awards" class="scroll-hint reveal" style="--d:.46s">
+      <span data-i18n="hero.scroll">Scroll to explore</span>
+      <span class="scroll-arrow">↓</span>
+    </a>
+  </header>
+
+  <main>
+    <!-- about -->
+    <section class="section" id="about">
+      <div class="section-head">
+        <span class="section-no">01</span>
+        <h2 class="section-title" data-i18n="about.title">About</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-lead">
+          <p data-i18n="about.lead">
+            I build AI agents and the data systems behind them &mdash; turning
+            raw, noisy data into something that can reason and decide.
+          </p>
+        </div>
+        <div class="about-body">
+          <p class="about-text" data-i18n="about.p1">
+            I&rsquo;m Yap How Chien, a Data Science &amp; Big Data Technology
+            student at <strong>Beijing Institute of Technology</strong>. I like
+            making new things, and I&rsquo;m most in flow when I&rsquo;m
+            vibecoding &mdash; turning a rough idea into something that actually
+            runs. I have a feel for data, and I still get a quiet thrill from the
+            moments technology makes you stop and think.
+          </p>
+          <p class="about-text" data-i18n="about.p2">
+            My main focus is <strong>AI agents</strong> &mdash; systems that can
+            reason and get things done. I compete often, and through 2025 that
+            grew into a series of awards across agent and database competitions,
+            and, more usefully, the habit of building well under pressure.
+          </p>
+          <p class="about-text" data-i18n="about.p3">
+            Right now I&rsquo;m <strong>looking for an internship</strong> in AI
+            agents and applied data science. Off the clock, you&rsquo;ll find me
+            at the gym or on the basketball court.
+          </p>
+          <ul class="about-tags">
+            <li data-i18n="about.tag1">AI Agents</li>
+            <li data-i18n="about.tag2">Machine Learning</li>
+            <li data-i18n="about.tag3">Big Data</li>
+            <li data-i18n="about.tag4">Database Design</li>
+            <li>OceanBase</li>
+            <li data-i18n="about.tag6">Vibe Coding</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- awards -->
+    <section class="section" id="awards">
+      <div class="section-head">
+        <span class="section-no">02</span>
+        <h2 class="section-title" data-i18n="awards.title">Awards &amp; Competitions</h2>
+        <span class="section-count" data-count>0</span>
+      </div>
+
+      <ol class="awards" data-awards>
+        <li class="award reveal" data-rank="silver">
+          <span class="award-rank"><span class="medal"></span><i data-i18n="award.rank.2nd">2nd</i></span>
+          <span class="award-main">
+            <span class="award-title" data-i18n="award.a1.title">&ldquo;China Telecom Cup&rdquo; Intelligent Agent Competition</span>
+            <span class="award-org" data-i18n="award.a1.org">Beijing Institute of Technology · Second Prize</span>
+          </span>
+          <span class="award-year">2025</span>
+        </li>
+
+        <li class="award reveal" data-rank="bronze">
+          <span class="award-rank"><span class="medal"></span><i data-i18n="award.rank.3rd">3rd</i></span>
+          <span class="award-main">
+            <span class="award-title" data-i18n="award.a2.title">OceanBase Database Design Competition</span>
+            <span class="award-org" data-i18n="award.a2.org">Beijing Region · Third Place</span>
+          </span>
+          <span class="award-year">2025</span>
+        </li>
+
+        <li class="award reveal" data-rank="bronze">
+          <span class="award-rank"><span class="medal"></span><i data-i18n="award.rank.3rd">3rd</i></span>
+          <span class="award-main">
+            <span class="award-title" data-i18n="award.a3.title">Intelligent Agent Innovation Competition</span>
+            <span class="award-org" data-i18n="award.a3.org">Third Prize</span>
+          </span>
+          <span class="award-year">2025</span>
+        </li>
+
+        <li class="award reveal" data-rank="bronze">
+          <span class="award-rank"><span class="medal"></span><i data-i18n="award.rank.3rd">3rd</i></span>
+          <span class="award-main">
+            <span class="award-title" data-i18n="award.a4.title">&ldquo;Code-On&rdquo; AI Costrict Competition</span>
+            <span class="award-org" data-i18n="award.a4.org">Third Prize</span>
+          </span>
+          <span class="award-year">2026</span>
+        </li>
+
+        <li class="award reveal" data-rank="finalist">
+          <span class="award-rank"><span class="medal"></span><i data-i18n="award.rank.final">Final</i></span>
+          <span class="award-main">
+            <span class="award-title" data-i18n="award.a5.title">Shanghai Lingang Maker Cup</span>
+            <span class="award-org" data-i18n="award.a5.org">Finalist</span>
+          </span>
+          <span class="award-year">2025</span>
+        </li>
+
+        <li class="award reveal" data-rank="entrant">
+          <span class="award-rank"><span class="medal"></span><i data-i18n="award.rank.entry">Entry</i></span>
+          <span class="award-main">
+            <span class="award-title" data-i18n="award.a6.title">Alibaba Cloud Database Development Competition</span>
+            <span class="award-org" data-i18n="award.a6.org">Participant</span>
+          </span>
+          <span class="award-year">2025</span>
+        </li>
+      </ol>
+    </section>
+
+    <!-- projects -->
+    <section class="section" id="projects">
+      <div class="section-head">
+        <span class="section-no">03</span>
+        <h2 class="section-title" data-i18n="projects.title">Projects</h2>
+        <span class="section-count">07</span>
+      </div>
+      <div class="projects">
+
+        <!-- Featured -->
+        <article class="project project--featured reveal">
+          <div class="pf-main">
+            <div class="project-top">
+              <span class="project-idx" data-i18n="p1.idx">P—01 · Featured</span>
+              <span class="project-tag" data-i18n="p1.tag">Multi-Agent System</span>
+            </div>
+            <h3 class="project-name" data-i18n="p1.name">MT · Local-Life Planning Agent</h3>
+            <p class="project-meta-line" data-i18n="p1.meta">Meituan 2025 LLM Agent Challenge · Track 06</p>
+            <p class="project-desc" data-i18n="p1.desc">
+              An end-to-end agent that turns a vague ask like &ldquo;plan our
+              weekend&rdquo; into an executable itinerary. Six agents collaborate
+              — intent, conflict detection, a ReAct planner, a self-critic that
+              triggers re-planning, and an action agent — over real Amap
+              POI/routing and live weather data. I added group voting with an
+              automatic re-plan loop, plus one-tap recovery when plans break
+              (rain, full tables, running late).
+            </p>
+            <ul class="project-stack">
+              <li>Python</li><li>Multi-Agent</li><li>ReAct</li><li>SSE</li><li>Amap / QWeather</li>
+            </ul>
+            <a class="project-link" href="https://github.com/chien-bot/meituan-local-agent" target="_blank" rel="noopener" data-i18n="project.viewgh">View on GitHub ↗</a>
+          </div>
+          <div class="pf-metrics">
+            <div class="metric"><span class="m-val">90.4%</span><span class="m-key" data-i18n="p1.m1">Constraint satisfaction</span></div>
+            <div class="metric"><span class="m-val">100%</span><span class="m-key" data-i18n="p1.m2">Plan completeness</span></div>
+            <div class="metric"><span class="m-val">≤30s</span><span class="m-key" data-i18n="p1.m3">Plan generation</span></div>
+            <div class="metric"><span class="m-val">6</span><span class="m-key" data-i18n="p1.m4">Collaborating agents</span></div>
+          </div>
+        </article>
+
+        <!-- DeepCodeResearch -->
+        <article class="project reveal">
+          <div class="project-top">
+            <span class="project-idx">P—02</span>
+            <span class="project-tag" data-i18n="p2.tag">Code-Gen Agent</span>
+          </div>
+          <h3 class="project-name">DeepCodeResearch</h3>
+          <p class="project-meta-line" data-i18n="p2.meta">OpenAtom Agent Challenge</p>
+          <p class="project-desc" data-i18n="p2.desc">
+            A multi-scenario agent runtime for complex code generation. Runs a
+            full pipeline — research → requirements → architecture → code →
+            test / self-repair → docs — with lightweight RAG over PDF/PPTX/DOCX.
+            I wired in real quality tools (flake8, pylint, bandit, mypy) and an
+            LLM self-reflection + autofix loop behind a plugin tool system.
+          </p>
+          <ul class="project-stack">
+            <li>Python</li><li>Multi-Agent</li><li>RAG</li><li>MCP</li><li>Self-repair</li>
+          </ul>
+          <a class="project-link" href="https://github.com/chien-bot/-AI-AI" target="_blank" rel="noopener" data-i18n="project.viewgh">View on GitHub ↗</a>
+        </article>
+
+        <!-- ResumeClaw -->
+        <article class="project reveal" style="--d:.06s">
+          <div class="project-top">
+            <span class="project-idx">P—03</span>
+            <span class="project-tag" data-i18n="p3.tag">AI Agent · MCP</span>
+          </div>
+          <h3 class="project-name">ResumeClaw 🦞</h3>
+          <p class="project-meta-line" data-i18n="p3.meta">AI Career Assistant</p>
+          <p class="project-desc" data-i18n="p3.desc">
+            An AI career assistant on the OpenClaw framework, driven through Lark
+            chat by Claude. Builds resumes conversationally (DOCX/HTML/PDF),
+            searches LinkedIn / Indeed / Google Jobs / JobStreet in parallel,
+            scores fit across five dimensions, and auto-fills applications via UI
+            automation — with a custom Node.js MCP server covering Malaysia &amp; SEA.
+          </p>
+          <ul class="project-stack">
+            <li>Python</li><li>OpenClaw</li><li>MCP</li><li>Claude</li><li>Automation</li>
+          </ul>
+          <a class="project-link" href="https://github.com/chien-bot/resume_claw" target="_blank" rel="noopener" data-i18n="project.viewgh">View on GitHub ↗</a>
+        </article>
+
+        <!-- VentureAI -->
+        <article class="project reveal" style="--d:.12s">
+          <div class="project-top">
+            <span class="project-idx">P—04</span>
+            <span class="project-tag" data-i18n="p4.tag">AI · EdTech</span>
+          </div>
+          <h3 class="project-name">VentureAI</h3>
+          <p class="project-meta-line" data-i18n="p4.meta">Entrepreneurship Tutor Agent</p>
+          <p class="project-desc" data-i18n="p4.desc">
+            An AI tutoring platform for university entrepreneurship education,
+            with a student coaching side and a teacher control panel. It maps
+            startup concepts (PMF, business-model canvas, AARRR) as a knowledge
+            graph and auto-scores projects against 9 rubric criteria + 15
+            hypergraph rules — every score backed by an evidence trace. The coach
+            teaches Socratically rather than handing out answers.
+          </p>
+          <ul class="project-stack">
+            <li>Next.js</li><li>FastAPI</li><li>Claude API</li><li>Knowledge Graph</li>
+          </ul>
+          <span class="project-private" data-i18n="project.private">Private repo</span>
+        </article>
+
+        <!-- SpeakMate -->
+        <article class="project reveal">
+          <div class="project-top">
+            <span class="project-idx">P—05</span>
+            <span class="project-tag" data-i18n="p5.tag">AI · Speech</span>
+          </div>
+          <h3 class="project-name">SpeakMate</h3>
+          <p class="project-meta-line" data-i18n="p5.meta">AI Speaking Coach</p>
+          <p class="project-desc" data-i18n="p5.desc">
+            An AI speaking coach for three scenarios — PPT presentations,
+            interview simulation, and self-introductions. It combines real-time
+            speech recognition (faster-whisper), structured AI feedback, and
+            speech synthesis (edge-tts) on a FastAPI + web stack, with a local
+            LLM via Ollama.
+          </p>
+          <ul class="project-stack">
+            <li>TypeScript</li><li>Python</li><li>FastAPI</li><li>Whisper</li><li>Ollama</li>
+          </ul>
+          <a class="project-link" href="https://github.com/chien-bot/Mindwatch" target="_blank" rel="noopener" data-i18n="project.viewgh">View on GitHub ↗</a>
+        </article>
+
+        <!-- Gold Trading System -->
+        <article class="project reveal" style="--d:.06s">
+          <div class="project-top">
+            <span class="project-idx">P—06</span>
+            <span class="project-tag" data-i18n="p6.tag">Big Data · Quant</span>
+          </div>
+          <h3 class="project-name" data-i18n="p6.name">Gold Trading System</h3>
+          <p class="project-meta-line" data-i18n="p6.meta">Spark Analytics Pipeline</p>
+          <p class="project-desc" data-i18n="p6.desc">
+            A big-data analysis and signal system for gold prices. A Spark
+            pipeline computes technical indicators (MA, EMA, MACD, RSI,
+            Bollinger) over collected market data, feeding a signal engine and
+            backtester behind a full-stack web app — with a pandas fallback when
+            Spark isn&rsquo;t available.
+          </p>
+          <ul class="project-stack">
+            <li>Python</li><li>Spark</li><li>Pandas</li><li>Docker</li><li>Quant</li>
+          </ul>
+          <a class="project-link" href="https://github.com/chien-bot/gold-trading-system" target="_blank" rel="noopener" data-i18n="project.viewgh">View on GitHub ↗</a>
+        </article>
+
+        <!-- MiniOB -->
+        <article class="project reveal" style="--d:.12s">
+          <div class="project-top">
+            <span class="project-idx">P—07</span>
+            <span class="project-tag" data-i18n="p7.tag">Database · C++</span>
+          </div>
+          <h3 class="project-name">MiniOB</h3>
+          <p class="project-meta-line" data-i18n="p7.meta">OceanBase DB Competition · 3rd, Beijing</p>
+          <p class="project-desc" data-i18n="p7.desc">
+            Database-kernel work for the National Collegiate Database Competition
+            (OceanBase). On the MiniOB teaching framework, I worked across the
+            query path in C++ — SQL parsing and resolution, the execution engine,
+            B+ tree indexing, and transactions — to pass the competition&rsquo;s
+            graded feature cases.
+          </p>
+          <ul class="project-stack">
+            <li>C++</li><li>DB Internals</li><li>B+ Tree</li><li>MVCC</li>
+          </ul>
+          <a class="project-link" href="https://github.com/chien-bot/miniob-2025" target="_blank" rel="noopener" data-i18n="project.viewgh">View on GitHub ↗</a>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- contact -->
+    <section class="section section--contact" id="contact">
+      <div class="section-head">
+        <span class="section-no">04</span>
+        <h2 class="section-title" data-i18n="contact.title">Contact</h2>
+      </div>
+      <div class="contact">
+        <p class="contact-lead" data-i18n="contact.lead">Open to collaborations, internships, and good problems.</p>
+        <div class="contact-links">
+          <a class="contact-link" href="mailto:howchien03@gmail.com">
+            <span class="cl-k" data-i18n="contact.email">Email</span>
+            <span class="cl-v">howchien03@gmail.com</span>
+            <span class="cl-arrow">↗</span>
+          </a>
+          <a class="contact-link" href="https://github.com/chien-bot" target="_blank" rel="noopener">
+            <span class="cl-k">GitHub</span>
+            <span class="cl-v">github.com/chien-bot</span>
+            <span class="cl-arrow">↗</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>Yap How Chien</span>
+    <span class="footer-mid" data-i18n="footer.mid">Designed &amp; built with care · <span data-year>2025</span></span>
+    <a href="#top" data-i18n="footer.top">Back to top ↑</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
